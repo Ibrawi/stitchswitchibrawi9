@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Description will be injected dynamically by SEOHead, this is a fallback -->
+    <meta name="description" content="Free online embroidery file converter. Convert DST, PES, JEF, VP3, and 40+ other formats instantly. No software installation required." />
+    
+    <!-- Immediate SVG Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230284c7'/><text x='50' y='70' font-family='Arial, sans-serif' font-size='60' font-weight='bold' fill='white' text-anchor='middle'>S</text></svg>" />
+    
+    <title>StitchSwitch - Embroidery Converter</title>
+
+    <!-- Default Open Graph / Social Tags (SPA Fallback) -->
+    <meta property="og:title" content="StitchSwitch - Free Online Embroidery Converter" />
+    <meta property="og:description" content="Convert embroidery files (DST, PES, JEF, VP3, and 40+ others) instantly online. No software installation required." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://stitchconverters.netlify.app/" />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1626544827763-d516dce335ca?auto=format&fit=crop&q=80&w=1200&h=630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    
+    <!-- Performance Optimizations for Ads -->
+    <link rel="preconnect" href="https://pagead2.googlesyndication.com" />
+    <link rel="preconnect" href="https://googleads.g.doubleclick.net" />
+
+    <!-- Google AdSense Main Loader (DISABLED UNTIL TRAFFIC ESTABLISHED) -->
+    <!-- When ready to apply: 
+         1. Uncomment the script below.
+         2. Replace 'ca-pub-XXXXXXXXXXXXXXXX' with your actual Publisher ID. 
+    -->
+    <!-- 
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+    -->
+
+    <!-- Google Analytics 4 (Optional - Add your ID when ready) -->
+    <!-- 
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XXXXXXXXXX');
+    </script> 
+    -->
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                50: '#f0f9ff',
+                100: '#e0f2fe',
+                200: '#bae6fd',
+                300: '#7dd3fc',
+                400: '#38bdf8',
+                500: '#0ea5e9',
+                600: '#0284c7',
+                700: '#0369a1',
+                800: '#075985',
+                900: '#0c4a6e',
+                950: '#082f49',
+              },
+              accent: {
+                50: '#fdf4ff',
+                100: '#fae8ff',
+                200: '#f5d0fe',
+                300: '#f0abfc',
+                400: '#e879f9',
+                500: '#d946ef',
+                600: '#c026d3',
+                700: '#a21caf',
+                800: '#86198f',
+                900: '#701a75',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@18.3.1",
+    "react-dom": "https://esm.sh/react-dom@18.3.1",
+    "react-dom/client": "https://esm.sh/react-dom@18.3.1/client",
+    "react/jsx-runtime": "https://esm.sh/react@18.3.1/jsx-runtime",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@0.344.0",
+    "fs": "https://aistudiocdn.com/fs@^0.0.1-security",
+    "path": "https://aistudiocdn.com/path@^0.12.7",
+    "url": "https://aistudiocdn.com/url@^0.11.4",
+    "vite": "https://aistudiocdn.com/vite@^5.1.4",
+    "@vitejs/plugin-react": "https://aistudiocdn.com/@vitejs/plugin-react@^4.2.1",
+    "dotenv": "https://aistudiocdn.com/dotenv@^16.4.5",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^0.1.1",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-slate-50 text-slate-900 antialiased">
+    <!-- Netlify Form Detection (Hidden) -->
+    <form name="contact" netlify netlify-honeypot="bot-field" hidden>
+      <input type="text" name="name" />
+      <input type="email" name="email" />
+      <textarea name="message"></textarea>
+    </form>
+
+    <div id="root"></div>
+    
+    <!-- Noscript Fallback for SEO Crawlers & Non-JS Users -->
+    <noscript>
+      <div style="padding: 20px; max-width: 800px; margin: 0 auto;">
+        <h1>StitchSwitch Embroidery Converter</h1>
+        <p>You need to enable JavaScript to use the converter tool. However, you can browse our resources below:</p>
+        <ul>
+          <li><a href="/formats">Supported Embroidery Formats</a></li>
+          <li><a href="/machines">Embroidery Machine Guides</a></li>
+          <li><a href="/routes">All Conversion Tools</a></li>
+          <li><a href="/learn">Embroidery Blog & Tutorials</a></li>
+        </ul>
+        <p>Convert DST, PES, JEF, VP3, and more online for free.</p>
+      </div>
+    </noscript>
+
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
